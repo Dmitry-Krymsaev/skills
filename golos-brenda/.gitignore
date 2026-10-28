@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+# Материал и паспорт пользователя - не в публичный репо
+PASSPORT.md
+PRODUCTS.md
+material*.md
+pairs.json
+key.json
+blind.md
+blind*.md
+key*.json
+pairs*.json
+*.zip
+# Исходные выгрузки переписки - не в публичный репо
+result.json
+*.csv
+chat*.txt
+_chat.txt
+messages/
+your_instagram_activity/
+*WhatsApp*.txt
+*.xlsx
+*.xls
+ChatExport_*/
+inbox/
+message_*.json
+# служебное ruflo-хуков - не в публичный репо
+.claude-flow/
